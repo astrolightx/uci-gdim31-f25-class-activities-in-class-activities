@@ -33,4 +33,7 @@ https://docs.google.com/document/d/1ZtUXbaq48lSscmZFjwwkLhq-6Y2Undi4IIagxdTtJH4/
 Activity 2
 1. The member variables the BatW6 has is the the speed of the bats.  
 2. The methods this class needs EnableChase(), & DisableChase(), and the Update() Method. 
-3. The EnableChase when enabled, the bats will follow the player and the Disable Chase when enabled, it will stop bats from moving. The Update method will update every frame when the enemy moves toward the player. 
+3. The EnableChase when enabled, the bats will follow the player and the Disable Chase when enabled, it will stop bats from moving. The Update method will update every frame when the enemy moves toward the player.
+
+### W8
+The problem with the code in step two was that it only moved the muskrat forward, not backwards. It's because there wasn't a method that would translate the movement (BOTH forward AND backward). So, we added "translate" to it in order to move the game object in a given direction. 
