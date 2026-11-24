@@ -37,3 +37,12 @@ Activity 2
 
 ### W8
 The problem with the code in step two was that it only moved the muskrat forward, not backwards. It's because there wasn't a method that would translate the movement (BOTH forward AND backward). So, we added "translate" to it in order to move the game object in a given direction. 
+
+### W9 
+Activity 1
+Drawing Link: 
+https://docs.google.com/document/d/1-g1lhZz1Otd_oiuh1RkYctNiJBu-UosuYqm0xxmPYbM/edit?usp=sharing
+
+Activity 2
+- I mostly worked on the environment of the final
+
