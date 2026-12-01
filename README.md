@@ -46,3 +46,13 @@ https://docs.google.com/document/d/1-g1lhZz1Otd_oiuh1RkYctNiJBu-UosuYqm0xxmPYbM/
 Activity 2
 - I mostly worked on the environment of the final
 
+### W10
+Activity 1:
+Drawing - https://docs.google.com/drawings/d/1Pbd-wDaU75jW0NArAbOxvRiE_cB0Twy4inziM2B4PjA/edit?usp=sharing
+
+Activity 2: 
+- added more kickable items in environment
+- stretched out background to be larger to get a more engaging game
+- fixed some items' backgrounds (was being transparent)
+
+
